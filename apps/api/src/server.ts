@@ -1,6 +1,7 @@
 import Fastify from "fastify";
 import cors from "@fastify/cors";
 import helmet from "@fastify/helmet";
+import rateLimit from "@fastify/rate-limit";
 import sensible from "@fastify/sensible";
 import dotenv from "dotenv";
 import { authRoutes } from "./routes/auth.routes.js";
@@ -32,6 +33,10 @@ await app.register(cors, {
 await app.register(helmet);
 
 await app.register(sensible);
+
+await app.register(rateLimit, {
+  global: false,
+});
 
 await app.register(authRoutes, {
   prefix: "/api/auth",
