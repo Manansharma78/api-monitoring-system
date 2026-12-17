@@ -46,11 +46,10 @@ You'll need Node.js, npm, and Docker Desktop installed.
    docker compose up -d
    ```
 
-3. Configure the required environment variables in the appropriate application folders. Use your local database and service credentials, and don't commit `.env` files.
 
-4. Install dependencies and start the API, scheduler, monitor worker, and frontend using the scripts configured in their respective folders.
+3. Install dependencies and start the API, scheduler, monitor worker, and frontend using the scripts configured in their respective folders.
 
-5. Open `http://localhost:3000` to view the dashboard.
+4. Open `http://localhost:3000` to view the dashboard.
 
 ## Current status
 
